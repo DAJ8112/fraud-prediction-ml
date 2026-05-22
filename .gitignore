@@ -1,0 +1,30 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Tooling ----
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Data (too large for GitHub) ----
+data/*.csv
+
+# ---- Heavy training artefacts ----
+outputs/models/*.pt
+outputs/models/*.pkl
+outputs/models/*.joblib
+outputs/*.csv
+
+# ---- Editor / IDE ----
+.idea/
+.vscode/
